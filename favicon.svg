@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Curage 75">
+  <rect width="32" height="32" rx="6" fill="#FAF8F4" stroke="#E9E3D7"/>
+  <path d="M16 6.5c-3.4 4-5.5 6.7-5.5 9.8a5.5 5.5 0 0 0 11 0c0-3.1-2.1-5.8-5.5-9.8Z"
+        fill="none" stroke="#7A6A3A" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M16 19.5v4" stroke="#1A1712" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
